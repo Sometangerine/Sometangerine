@@ -28,6 +28,7 @@ visit my DNI here! I share one w The Sin Incarnate \^\^
 
 - >  https://docs.google.com/document/d/1Cs8-IX-6ohx3IVcRO-WFKdeUSJemLjhlXaJSClnBi5U/edit?usp=sharing
 
+Also, if you happen to know anyone that goes by "sh3d3mon", "twrpilda", "Ferrybagel", "K&Co.", or "bored_beanies", do not interact, please, you are associated with a VERY problematic person.
 \-  \-  \-  \-  \-  \-  \- / Goodbye! / \-  \-  \-  \-  \-  \-  \-
 
 
