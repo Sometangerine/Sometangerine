@@ -38,5 +38,6 @@ Also, if you happen to know anyone that goes by "sh3d3mon", "twrpilda", "Ferryba
 <img src="https://komarev.com/ghpvc/?username=Sometangerine" alt="Profile Views"  />
 
 Come decorate my tree!
-https://decomytree.net/t/SS6f8Q
+https://colormytree.me/2026/01M97G6VKA0SGJC5HQYWRJ1MS0
 Merry Christmas, yall! :D
+Oh yeah, to those having deco for your tree links, use something else, deco uses ai!!!
