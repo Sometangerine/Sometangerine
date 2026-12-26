@@ -28,7 +28,7 @@ visit my DNI here! I share one w The Sin Incarnate \^\^
 
 - >  https://docs.google.com/document/d/1Cs8-IX-6ohx3IVcRO-WFKdeUSJemLjhlXaJSClnBi5U/edit?usp=sharing
 
-Also, if you happen to know anyone that goes by "sh3d3mon", "twrpilda", "Ferrybagel", "K&Co.", or "bored_beanies", do not interact, please, you are associated with a VERY problematic person.
+Also, if you happen to know anyone that goes by "sh3d3mon", "twrpilda/twerpilda", "Ferrybagel", "K&Co.", or "bored_beanies", do not interact, please, you are associated with a VERY problematic person.
 
 
 ANOTHER THING i should add!! If you've heard from a sys that me and my friend supposedly "cheated" on them or did horrible stuff to them, please ignore them and go about your day!! They are someone me and my friend used to be friends with, and we both ended up leaving them due to how they treated us. We have TRIED to resolve this in private, and it did not work out. Me and my friend have already moved on, and they should as well. A google doc will soon be made with screenshots provided of their treatment. ^^
@@ -39,13 +39,3 @@ ANOTHER THING i should add!! If you've heard from a sys that me and my friend su
 <img width="600" height="80" alt="image" src="https://github.com/user-attachments/assets/2aa0e9d5-14f6-4132-8e02-fe08a3c0ea2f" />
 
 <img src="https://komarev.com/ghpvc/?username=Sometangerine" alt="Profile Views"  />
-
-Come decorate our trees!
-
-https://colormytree.me/2026/01M97FT5A8FZX1E2BN79NYT8BM?page=1
-
-https://colormytree.me/2026/01M9H1D91PCZE9N3T1A65729AR
-
-Merry Christmas, yall! :D
-
-Oh yeah, to those having deco for your tree links, use something else, deco uses ai!!!
