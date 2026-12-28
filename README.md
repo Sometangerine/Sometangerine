@@ -31,7 +31,7 @@ visit my DNI here! I share one w The Sin Incarnate \^\^
 Also, if you happen to know anyone that goes by "sh3d3mon", "twrpilda/twerpilda", "Ferrybagel", "K&Co.", or "bored_beanies", do not interact, please, you are associated with a VERY problematic person.
 
 
-ANOTHER THING i should add!! If you've heard from a sys that me and my friend supposedly "cheated" on them or did horrible stuff to them, please ignore them and go about your day!! They are someone me and my friend used to be friends with, and we both ended up leaving them due to how they treated us. We have TRIED to resolve this in private, and it did not work out. Me and my friend have already moved on, and they should as well. A google doc will soon be made with screenshots provided of their treatment. ^^
+ANOTHER THING i should add!! If you've heard from a sys that me and my friend supposedly "cheated" on them or did horrible stuff to them, please ignore them and go about your day!! They are someone me and my friend used to be friends with, and we both ended up leaving them due to how they treated us. We have TRIED to resolve this in private, and it did not work out. Me and my friend have already moved on, and they should as well. We have updated our DNI list to have a section dedicated to showing screenshots of the sys and their behavior towards me and my friend. ^^
 
 \-  \-  \-  \-  \-  \-  \- / Goodbye! / \-  \-  \-  \-  \-  \-  \-
 
